@@ -4,23 +4,126 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="https://supernihil.github.io/hardbrut/hardbrut.css">
+    <link rel="stylesheet" href="./hardbrut.css">
     <link rel="stylesheet" href="./style.css">
     <title>Illuminati...</title>
 </head>
 
 <body>
     <header>
-        <h1>Our FAQ</h1>
-        <p>A few common questions</p>
+        <img id="logo" src="./our-logo.svg" >
+        <h1 id="title">Illuminati FAQ</h1>
+        <p>A few common questions we arent asked..</p>
     </header>
     <main>
         <section>
-            <h2>Questions</h2>
+            <div class="grid">
+                <div class="col-4">
+                    <div class="card">
+                        <div class="card-body">
+                            <p class="text-sm text-muted text-uppercase">Our influence</p>
+                            <h3 style="margin:0">95%</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-4">
+                    <div class="card">
+                        <div class="card-body">
+                            <p class="text-sm text-muted text-uppercase">Active operations</p>
+                            <h3 style="margin:0">48,641</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-4">
+                    <div class="card">
+                        <div class="card-body">
+                            <p class="text-sm text-muted text-uppercase">Countrys</p>
+                            <h3 style="margin:0">195</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section>
+            <h2>About Us</h2>
+            <details>
+                <summary>Who are we?</summary>
+                <p>Sit minima provident qui minus inventore consectetur sunt beatae. Quo corrupti ex quis. Corporis sunt
+                    voluptate ea et pariatur. Eligendi et voluptatem quaerat. Dolor laboriosam ut est soluta dolore.</p>
+            </details>
+            <details>
+                <summary>Who do we work for?</summary>
+                <p>Sit minima provident qui minus inventore consectetur sunt beatae. Quo corrupti ex quis. Corporis sunt
+                    voluptate ea et pariatur. Eligendi et voluptatem quaerat. Dolor laboriosam ut est soluta dolore.</p>
+            </details>
+            <details>
+                <summary>What is our goal?</summary>
+                <p>Sit minima provident qui minus inventore consectetur sunt beatae. Quo corrupti ex quis. Corporis sunt
+                    voluptate ea et pariatur. Eligendi et voluptatem quaerat. Dolor laboriosam ut est soluta dolore.</p>
+            </details>
+            <details>
+                <summary>How do we find you?</summary>
+                <p>Sit minima provident qui minus inventore consectetur sunt beatae. Quo corrupti ex quis. Corporis sunt
+                    voluptate ea et pariatur. Eligendi et voluptatem quaerat. Dolor laboriosam ut est soluta dolore.</p>
+            </details>
+            <details>
+                <summary>When are we located?</summary>
+                <p>Sit minima provident qui minus inventore consectetur sunt beatae. Quo corrupti ex quis. Corporis sunt
+                    voluptate ea et pariatur. Eligendi et voluptatem quaerat. Dolor laboriosam ut est soluta dolore.</p>
+            </details>
+            <details>
+                <summary>You think you know us?</summary>
+                <p>Sit minima provident qui minus inventore consectetur sunt beatae. Quo corrupti ex quis. Corporis sunt
+                    voluptate ea et pariatur. Eligendi et voluptatem quaerat. Dolor laboriosam ut est soluta dolore.</p>
+            </details>
+        </section>
+        <section>
+            <h2>Our Goals</h2>
+            <details>
+                <summary>World Control</summary>
+                <p>Sit minima provident qui minus inventore consectetur sunt beatae. Quo corrupti ex quis. Corporis sunt
+                    voluptate ea et pariatur. Eligendi et voluptatem quaerat. Dolor laboriosam ut est soluta dolore.</p>
+            </details>
+            <details>
+                <summary>Coverups</summary>
+                <p>Sit minima provident qui minus inventore consectetur sunt beatae. Quo corrupti ex quis. Corporis sunt
+                    voluptate ea et pariatur. Eligendi et voluptatem quaerat. Dolor laboriosam ut est soluta dolore.</p>
+            </details>
+            <details>
+                <summary>Conspiracies</summary>
+                <p>Sit minima provident qui minus inventore consectetur sunt beatae. Quo corrupti ex quis. Corporis sunt
+                    voluptate ea et pariatur. Eligendi et voluptatem quaerat. Dolor laboriosam ut est soluta dolore.</p>
+            </details>
+            <details>
+                <summary>Tracking</summary>
+                <p>Sit minima provident qui minus inventore consectetur sunt beatae. Quo corrupti ex quis. Corporis sunt
+                    voluptate ea et pariatur. Eligendi et voluptatem quaerat. Dolor laboriosam ut est soluta dolore.</p>
+            </details>
+            <details>
+                <summary>Mind Control</summary>
+                <p>Sit minima provident qui minus inventore consectetur sunt beatae. Quo corrupti ex quis. Corporis sunt
+                    voluptate ea et pariatur. Eligendi et voluptatem quaerat. Dolor laboriosam ut est soluta dolore.</p>
+            </details>
+            <details>
+                <summary>Large scale Operations</summary>
+                <p>Sit minima provident qui minus inventore consectetur sunt beatae. Quo corrupti ex quis. Corporis sunt
+                    voluptate ea et pariatur. Eligendi et voluptatem quaerat. Dolor laboriosam ut est soluta dolore.</p>
+            </details>
         </section>
     </main>
     <footer>
-        <p>Copyright &copy; 2026 Joseph Friend</p>
+        <hr>
+        <div class="tab-list">
+        <button onclick="document.getElementById('d').showModal()">Contact You?</button>
+        <dialog id="d">
+            <h4>Are you sure?</h4>
+            <div class="cluster">
+                <button onclick="document.getElementById('d').close()">Contact Me</button>
+                <button class="cancel" onclick="document.getElementById('d').close()">Cancel</button>
+            </div>
+        </dialog>
+        </div>
+        <p>Copyright &copy; <span class="scramble">2026 Joseph Friend</span></p>
     </footer>
 </body>
 

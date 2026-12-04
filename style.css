@@ -1,0 +1,13 @@
+body {
+    padding: 2%;
+}
+
+#logo {
+    border: none;
+    box-shadow: none;
+    width: 10em;
+}
+
+#title {
+    margin-top: 1%;
+}
