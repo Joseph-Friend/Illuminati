@@ -12,3 +12,12 @@ function ScrambleString(text) {
     return a.join("");
 }
 
+function ScramblePage() {
+    var texts = document.getElementsByClassName("scramble");
+    for (let i = 0; i < texts.length; i++) {
+        const element = texts[i];
+        element.innerHTML = ScrambleString(element.innerHTML);
+    };
+}
+
+setInterval(ScramblePage, 500);
