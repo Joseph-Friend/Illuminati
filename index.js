@@ -1,3 +1,5 @@
+var counter = 48641
+
 // From https://stackoverflow.com/questions/3943772/how-do-i-shuffle-the-characters-in-a-string-in-javascript
 function ScrambleString(text) {
     var a = text.split(""),
@@ -20,4 +22,12 @@ function ScramblePage() {
     };
 }
 
+function IncreaseOperations() {
+    var operations = document.getElementById("operations")
+    counter += Math.floor(Math.random() * 13);
+    nfObject = new Intl.NumberFormat('en-US');
+    operations.innerHTML = nfObject.format(counter);
+}
+
 setInterval(ScramblePage, 500);
+setInterval(IncreaseOperations, 1500);
